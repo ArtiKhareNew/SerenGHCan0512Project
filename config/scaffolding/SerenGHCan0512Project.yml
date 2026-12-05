@@ -7,3 +7,13 @@ packages:
   gitUrl: https://github.com/ArtiKhareNew
   gitUsername: ArtiKhareNew
   gitBranch: main
+- name: multiplypublicservice
+  gitServerName: srcCtrl_shared_bitbucket_Arti
+  gitUrl: https://bitbucket.org/testartiibm
+  gitUsername: artikhare
+  gitBranch: master
+services:
+- serviceName: project.serenghcan0512.streaming.connections:EmbeddedMessaging
+  packages:
+  - name: SerenGHCan0512Project
+    version: "1.0"
