@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<Values version="2.0">
+  <value name="node_type">connectorAccount</value>
+  <value name="node_subtype">streamingAccount</value>
+  <value name="node_nsName">project.serenghcan0512.streaming.connections:EmbeddedMessaging</value>
+  <value name="node_pkg">SerenGHCan0512Project</value>
+  <value name="is_public">false</value>
+  <value name="assetId">SerenGHCan0512Project.project.serenghcan0512.streaming.connections:EmbeddedMessaging</value>
+  <value name="connectionName">EmbeddedMessaging</value>
+  <value name="description">This is the default embedded messaging account</value>
+  <value name="providerURI">nhp://stage00-dev9597563-um-0.int-dev9597563.svc.cluster.local:9000/</value>
+  <value name="clientId">EM145f3086bc0940a996afb804abb091f5</value>
+  <value name="securityProtocol"></value>
+  <value name="additionalProperties"></value>
+  <record name="node_hints" javaclass="com.wm.util.Values">
+    <value name="createdBy">Arti.Khare@ibm.com</value>
+    <value name="createdDate">2026-12-05T11:55:14.527319741Z</value>
+    <value name="modifiedBy">Arti.Khare@ibm.com</value>
+    <value name="lastModifiedDate">2026-12-05T11:55:14.527319741Z</value>
+  </record>
+</Values>
